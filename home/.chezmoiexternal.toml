@@ -1,0 +1,8 @@
+# Installed outside vim.pack so it can be skipped per machine; vim.pack's
+# shared lockfile would otherwise install it everywhere.
+[".local/share/nvim/site/pack/chezmoi/start/claude-keyfinder.nvim"]
+type = "git-repo"
+url = "https://github.com/jkwill87/claude-keyfinder.nvim.git"
+refreshPeriod = "168h"
+clone.args = ["--depth", "1"]
+pull.args = ["--ff-only"]

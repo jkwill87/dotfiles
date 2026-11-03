@@ -22,5 +22,9 @@
 bin/zz
 {{- end }}
 
+{{- if not (lookPath "claude") }}
+.local/share/nvim/site/pack/chezmoi/start/claude-keyfinder.nvim
+{{- end }}
+
 .config/fish/fish_variables
 README.md

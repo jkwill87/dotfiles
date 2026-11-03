@@ -1,4 +1,8 @@
-require('claude-keyfinder').setup {
+-- Installed by chezmoi (.chezmoiexternal.toml) only where `claude` is on PATH
+local ok, keyfinder = pcall(require, 'claude-keyfinder')
+if not ok then return end
+
+keyfinder.setup {
   -- Keep Claude Code telemetry off for these background lookups
   args = {
     '--settings',
@@ -14,4 +18,4 @@ require('claude-keyfinder').setup {
   },
 }
 
-vim.keymap.set('n', '<Leader>?', function() require('claude-keyfinder').ask() end, { desc = 'Ask Claude for a key or command' })
+vim.keymap.set('n', '<Leader>?', keyfinder.ask, { desc = 'Ask Claude for a key or command' })
