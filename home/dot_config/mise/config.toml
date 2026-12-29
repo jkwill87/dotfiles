@@ -8,6 +8,7 @@ node = "26"
 python = "latest"
 ripgrep = "latest"
 starship = "latest"
+tree-sitter = "latest"
 zoxide = "latest"
 
 [settings]
